@@ -1,6 +1,6 @@
 # Treat Fight
 
-A pixel-art arcade fighting game: three dog trainers, three treats, five hungry dogs.
+A pixel-art arcade fighting game: five dog trainers, five treats, five hungry dogs.
 
 **Play it: https://sydrouxba5.github.io/treat-fight/**
 

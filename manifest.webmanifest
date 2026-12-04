@@ -1,7 +1,7 @@
 {
   "name": "Treat Fight",
   "short_name": "Treat Fight",
-  "description": "A pixel-art arcade fighting game: three dog trainers, three treats, five hungry dogs.",
+  "description": "A pixel-art arcade fighting game: five dog trainers, five treats, five hungry dogs.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
